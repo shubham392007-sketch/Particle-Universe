@@ -1,0 +1,6 @@
+{
+  "name": "Particle Universe",
+  "description": "A collaborative real-time AI-powered particle ecosystem where multiple users interact inside a living digital universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
